@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>植物の成長記録 Plant Growth Journal</title>
+<meta name="description" content="植物の写真を撮りためて、縦長の一枚の画像にまとめて共有できます。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="植物の成長記録 Plant Growth Journal">
+<meta property="og:description" content="植物の写真を撮りためて、縦長の一枚の画像にまとめて共有できます。">
+<meta property="og:image" content="https://botanodev.github.io/plantrecord/icon.png">
+<meta property="og:url" content="https://botanodev.github.io/plantrecord/index-ja.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="icon.png">
+<link rel="alternate" hreflang="en" href="https://botanodev.github.io/plantrecord/">
+<link rel="alternate" hreflang="zh-Hant" href="https://botanodev.github.io/plantrecord/index-zh.html">
+<link rel="alternate" hreflang="ja" href="https://botanodev.github.io/plantrecord/index-ja.html">
+<link rel="alternate" hreflang="ko" href="https://botanodev.github.io/plantrecord/index-ko.html">
+<link rel="alternate" hreflang="x-default" href="https://botanodev.github.io/plantrecord/">
+
+<style>
+  :root {
+    --bg: #F5F7F4; --ink: #1A1D18; --muted: #4A5147; --hair: #DCE0D8;
+    --brand: #5273A8; --green: #4C7A3F; --card: #FFFFFF;
+    --btn: #1A1D18; --btnink: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101410; --ink: #E2E5DC; --muted: #B3BCAC; --hair: #2B322A;
+      --green: #9DD48B; --card: #171B16;
+      --btn: #E2E5DC; --btnink: #101410;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: system-ui, "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", sans-serif;
+    line-height: 1.75; -webkit-font-smoothing: antialiased;
+  }
+  header { background: var(--brand); color: #fff; padding: 20px 20px 36px; }
+  header .inner, .wrap { max-width: 40rem; margin: 0 auto; }
+  header .bar {
+    display: flex; justify-content: space-between; align-items: center;
+    gap: 10px; flex-wrap: wrap; margin-bottom: 28px; font-size: .9rem;
+  }
+  header .bar a { color: #DCE4F2; text-decoration: none; }
+  header .bar strong { color: #fff; }
+  header .bar nav { display: flex; gap: 12px; flex-wrap: wrap; }
+  header .app { display: flex; gap: 16px; align-items: center; }
+  header img {
+    width: 76px; height: 76px; border-radius: 18px; flex: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,.18);
+  }
+  header h1 { margin: 0; font-size: 1.6rem; line-height: 1.3; letter-spacing: -.01em; }
+  header h1 small { display: block; font-size: .9rem; font-weight: 400; color: #DCE4F2; }
+  header .line { margin: 18px 0 0; color: #EEF2F9; font-size: 1.02rem; }
+
+  .stores {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    margin: -22px 0 8px; position: relative;
+  }
+  .stores a, .stores span {
+    display: block; padding: 11px 14px; text-decoration: none;
+    border-radius: 12px; line-height: 1.25; text-align: center;
+  }
+  .stores a { background: var(--btn); color: var(--btnink); box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+  .stores span { background: var(--card); color: var(--muted); border: 1px solid var(--hair); }
+  .stores small { display: block; font-size: .75rem; opacity: .75; }
+  .stores b { font-size: 1.05rem; white-space: nowrap; }
+
+  .wrap { padding: 0 20px 64px; }
+  .desc { margin-top: 28px; }
+  .desc h2 { font-size: 1.08rem; margin: 36px 0 10px; }
+  .desc p { margin: 0 0 14px; }
+  .desc ul, .desc ol { margin: 0 0 14px; padding-left: 1.3em; }
+  .desc li { margin-bottom: 6px; }
+  .desc li::marker { color: var(--green); }
+
+  footer {
+    margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--hair);
+    color: var(--muted); font-size: .92rem;
+  }
+  footer a { color: var(--green); }
+  footer p { margin: 0 0 10px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <div class="bar">
+      <a href="/index-ja.html">&larr; Botano</a>
+      <nav>
+        <a href="./?en">English</a>
+        <a href="index-zh.html">中文</a>
+        <strong>日本語</strong>
+        <a href="index-ko.html">한국어</a>
+      </nav>
+    </div>
+    <div class="app">
+      <img src="icon.png" alt="" width="76" height="76">
+      <h1>植物の成長記録<small>Plant Growth Journal</small></h1>
+    </div>
+    <p class="line">植物の写真を撮りためて、縦長の一枚の画像にまとめて共有できます。</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stores">
+    <a href="https://play.google.com/store/apps/details?id=com.botano.plantrecord"><small>Android</small><b>Google Play</b></a>
+    <a href="https://apps.apple.com/app/id6836677754"><small>iPhone</small><b>App Store</b></a>
+  </div>
+
+  <div class="desc">
+<p>植物のための写真日記です。そして、できあがる「縦長の一枚」がこのアプリの主役です。</p>
+<p>ときどき植物の写真を撮っておく。数か月後、その写真が一枚の縦長画像にまとまります。いちばん新しい写真が上、下へたどるほど過去へ。どれだけ育ったかが、一枚でわかります。</p>
+<h2>できること</h2>
+<p><b>縦長画像</b><br>その株の写真を期間全体から均等に選び、一枚の縦長画像にします。日付は各写真の隅に入ります。写真は切り取りません——伝えたいのは時間の流れであり、上を切り落とせば成長そのものが見えなくなるからです。</p>
+<p><b>グリッド</b><br>最大16枚の正方形グリッド。下に期間が一行入ります。縦長画像が「どれだけの時間が経ったか」を証明するのに対して、グリッドは「その株にいくつの表情があるか」を見せます。</p>
+<p><b>お世話の記録</b><br>水やり、肥料、植え替え、用土替え。それぞれに日付と、必要ならメモを添えられます。</p>
+<p><b>水やり通知</b><br>株ごと、またはグループごとに間隔を設定できます。任意で、しかも控えめです。ここは記録する場所であって、せかすアプリではありません。</p>
+<p><b>カメラとアルバム</b><br>アプリ内で撮る。またはアルバムから取り込む。アプリ内で撮った写真は端末の写真アルバムにも保存されるので、このアプリの中だけに閉じ込められることはありません。</p>
+<p><b>バックアップ</b><br>記録も写真もまとめて一つのファイルに書き出し、新しい端末で読み込めます。</p>
+<h2>プライバシー</h2>
+<p>アカウント登録もログインもありません。写真やメモが端末の外に出ることはなく、どの通信にも含まれません。このアプリが通信するのは、広告の読み込みとメンバーシップ購入の確認の二つだけです。</p>
+<h2>無料版とメンバーシップ</h2>
+<p>無料版：同時に10株まで、バナー広告あり。縦長画像とグリッドのプレビューはいつでも無制限。保存と共有は、短い動画広告を1本見ると24時間ぶん使えるようになります。</p>
+<p>メンバーシップ：買い切りで、定期購入ではありません。広告と10株の上限が、どちらも永久になくなります。</p>
+<h2>植物だけではありません</h2>
+<p>食事の写真でグリッドを一枚。子どもの一年に一枚。変化を見たいものなら何でも。</p>
+  </div>
+
+  <footer>
+    <p>ご質問・ご要望はアプリの「設定 → 意見とサポート」から、またはメール <a href="mailto:botanodev@gmail.com">botanodev@gmail.com</a> まで。</p>
+    <p><a href="/plantrecord/privacy-en.html">プライバシーポリシー</a> &middot; <a href="/plantrecord/privacy-zh.html">繁體中文</a></p>
+    <p><a href="/index-ja.html">Botano のほかのアプリ</a></p>
+  </footer>
+</div>
+</body>
+</html>

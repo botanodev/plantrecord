@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>植物成長紀錄 Plant Growth Journal</title>
+<meta name="description" content="幫植物拍照記錄成長，匯出成一張可以分享的直式長圖。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="植物成長紀錄 Plant Growth Journal">
+<meta property="og:description" content="幫植物拍照記錄成長，匯出成一張可以分享的直式長圖。">
+<meta property="og:image" content="https://botanodev.github.io/plantrecord/icon.png">
+<meta property="og:url" content="https://botanodev.github.io/plantrecord/index-zh.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="icon.png">
+<link rel="alternate" hreflang="en" href="https://botanodev.github.io/plantrecord/">
+<link rel="alternate" hreflang="zh-Hant" href="https://botanodev.github.io/plantrecord/index-zh.html">
+<link rel="alternate" hreflang="ja" href="https://botanodev.github.io/plantrecord/index-ja.html">
+<link rel="alternate" hreflang="ko" href="https://botanodev.github.io/plantrecord/index-ko.html">
+<link rel="alternate" hreflang="x-default" href="https://botanodev.github.io/plantrecord/">
+
+<style>
+  :root {
+    --bg: #F5F7F4; --ink: #1A1D18; --muted: #4A5147; --hair: #DCE0D8;
+    --brand: #5273A8; --green: #4C7A3F; --card: #FFFFFF;
+    --btn: #1A1D18; --btnink: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101410; --ink: #E2E5DC; --muted: #B3BCAC; --hair: #2B322A;
+      --green: #9DD48B; --card: #171B16;
+      --btn: #E2E5DC; --btnink: #101410;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: system-ui, "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", sans-serif;
+    line-height: 1.75; -webkit-font-smoothing: antialiased;
+  }
+  header { background: var(--brand); color: #fff; padding: 20px 20px 36px; }
+  header .inner, .wrap { max-width: 40rem; margin: 0 auto; }
+  header .bar {
+    display: flex; justify-content: space-between; align-items: center;
+    gap: 10px; flex-wrap: wrap; margin-bottom: 28px; font-size: .9rem;
+  }
+  header .bar a { color: #DCE4F2; text-decoration: none; }
+  header .bar strong { color: #fff; }
+  header .bar nav { display: flex; gap: 12px; flex-wrap: wrap; }
+  header .app { display: flex; gap: 16px; align-items: center; }
+  header img {
+    width: 76px; height: 76px; border-radius: 18px; flex: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,.18);
+  }
+  header h1 { margin: 0; font-size: 1.6rem; line-height: 1.3; letter-spacing: -.01em; }
+  header h1 small { display: block; font-size: .9rem; font-weight: 400; color: #DCE4F2; }
+  header .line { margin: 18px 0 0; color: #EEF2F9; font-size: 1.02rem; }
+
+  .stores {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    margin: -22px 0 8px; position: relative;
+  }
+  .stores a, .stores span {
+    display: block; padding: 11px 14px; text-decoration: none;
+    border-radius: 12px; line-height: 1.25; text-align: center;
+  }
+  .stores a { background: var(--btn); color: var(--btnink); box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+  .stores span { background: var(--card); color: var(--muted); border: 1px solid var(--hair); }
+  .stores small { display: block; font-size: .75rem; opacity: .75; }
+  .stores b { font-size: 1.05rem; white-space: nowrap; }
+
+  .wrap { padding: 0 20px 64px; }
+  .desc { margin-top: 28px; }
+  .desc h2 { font-size: 1.08rem; margin: 36px 0 10px; }
+  .desc p { margin: 0 0 14px; }
+  .desc ul, .desc ol { margin: 0 0 14px; padding-left: 1.3em; }
+  .desc li { margin-bottom: 6px; }
+  .desc li::marker { color: var(--green); }
+
+  footer {
+    margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--hair);
+    color: var(--muted); font-size: .92rem;
+  }
+  footer a { color: var(--green); }
+  footer p { margin: 0 0 10px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <div class="bar">
+      <a href="/index-zh.html">&larr; Botano</a>
+      <nav>
+        <a href="./?en">English</a>
+        <strong>中文</strong>
+        <a href="index-ja.html">日本語</a>
+        <a href="index-ko.html">한국어</a>
+      </nav>
+    </div>
+    <div class="app">
+      <img src="icon.png" alt="" width="76" height="76">
+      <h1>植物成長紀錄<small>Plant Growth Journal</small></h1>
+    </div>
+    <p class="line">幫植物拍照記錄成長，匯出成一張可以分享的直式長圖。</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stores">
+    <a href="https://play.google.com/store/apps/details?id=com.botano.plantrecord"><small>Android</small><b>Google Play</b></a>
+    <a href="https://apps.apple.com/app/id6836677754"><small>iPhone</small><b>App Store</b></a>
+  </div>
+
+  <div class="desc">
+<p>給植物的照片日記——而它做出來的那張長圖，才是重點。</p>
+<p>偶爾幫植物拍一張。幾個月後，這些照片會疊成一張直式長圖：最新的在最上面，往下讀就是回到過去。一張圖就看得出它長了多少，而且可以直接分享。</p>
+<h2>它會做什麼</h2>
+<p><b>直式長圖</b><br>從整段期間裡均勻挑出照片，排成一張直式長圖，日期疊在每張照片的角落。照片一律不裁切——這張圖要講的是時間，而切掉植物的頂端，正好會把成長藏起來。</p>
+<p><b>格狀組圖</b><br>最多 16 格的方形組圖，底部一行寫出期間。長圖證明的是時間，格狀給的是「這一株有多少種樣子」。</p>
+<p><b>照護紀錄</b><br>澆水、施肥、換盆、換介質，每一筆都有日期，想寫備註也可以。</p>
+<p><b>澆水提醒</b><br>可以按單株、也可以按群組設定間隔。它是選配的，而且刻意安靜——這是記錄的地方，不是一直催你的 app。</p>
+<p><b>拍照與相簿</b><br>在 app 裡直接拍，或從相簿匯入。在 app 裡拍的照片會同時存進你原本的相簿，不會被關在這一個 app 裡面。</p>
+<p><b>備份</b><br>把紀錄和照片一起匯出成單一檔案，換手機時再匯入回來。</p>
+<h2>隱私</h2>
+<p>不需要帳號，也不需要登入。你的照片與文字不會離開這支手機，不會出現在任何一次網路請求裡。這個 app 只為兩件事連網：載入廣告，以及確認會員購買。</p>
+<h2>免費版與會員</h2>
+<p>免費版：同時最多 10 株，會顯示橫幅廣告。長圖與格狀組圖的預覽一律免費、無限次；要儲存或分享時，看一支短影片就能解鎖 24 小時。</p>
+<p>會員：一次買斷，不是訂閱。廣告與 10 株上限一起永久移除。</p>
+<h2>不只是植物</h2>
+<p>聚餐完的一張九宮格。孩子的每一年。任何你想看見變化的東西。</p>
+  </div>
+
+  <footer>
+    <p>有問題或建議，可以在 App 裡的「設定 → 意見與支援」寄給我，或寄到 <a href="mailto:botanodev@gmail.com">botanodev@gmail.com</a>。</p>
+    <p><a href="/plantrecord/privacy-zh.html">隱私權政策</a> &middot; <a href="/plantrecord/privacy-en.html">English</a></p>
+    <p><a href="/index-zh.html">Botano 的其他 App</a></p>
+  </footer>
+</div>
+</body>
+</html>

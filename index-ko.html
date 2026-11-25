@@ -69,6 +69,16 @@
   .stores b { font-size: 1.05rem; white-space: nowrap; }
 
   .wrap { padding: 0 20px 64px; }
+  .photos { display: grid; gap: 14px; margin: 28px 0 0; align-items: start; }
+  .photos.n2 { grid-template-columns: 1fr 1fr; }
+  .photos figure { margin: 0; }
+  .photos img {
+    display: block; width: 100%; height: auto; border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.14);
+  }
+  .photos figcaption { color: var(--muted); font-size: .86rem; margin-top: 8px; line-height: 1.5; }
+  /* 長圖很長：手機上限制寬度，不然要滑很久才看到內文 */
+  .photos .long { max-width: 220px; margin: 0 auto; }
   .desc { margin-top: 28px; }
   .desc h2 { font-size: 1.08rem; margin: 36px 0 10px; }
   .desc p { margin: 0 0 14px; }
@@ -111,6 +121,9 @@
     <a href="https://apps.apple.com/app/id6836677754"><small>iPhone</small><b>App Store</b></a>
   </div>
 
+  <div class="photos n1">
+    <figure class="long"><img src="img/long-en.jpg" width="540" height="2198" alt="앱으로 만든 세로 이미지. 맨 위가 최신, 아래로 갈수록 과거입니다." loading="lazy"><figcaption>앱으로 만든 세로 이미지. 맨 위가 최신, 아래로 갈수록 과거입니다.</figcaption></figure>
+  </div>
   <div class="desc">
 <p>식물을 위한 사진 일기입니다. 그리고 이 앱의 주인공은 완성된 &#x27;세로 한 장&#x27;입니다.</p>
 <p>가끔 식물 사진을 찍어 두세요. 몇 달 뒤 그 사진들이 한 장의 세로 이미지로 쌓여 올라갑니다. 가장 최근 사진이 맨 위, 아래로 내려갈수록 과거로. 얼마나 자랐는지가 한 장에 담깁니다. 어디에든 그대로 공유하세요.</p>
